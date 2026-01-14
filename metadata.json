@@ -1,0 +1,5 @@
+{
+  "name": "Agenda Mockup Studio",
+  "description": "A high-end web application to visualize agenda cover designs in a 3D-like open layout. Upload front and back covers, customize colors, and use Gemini AI to generate design insights.",
+  "requestFramePermissions": []
+}
